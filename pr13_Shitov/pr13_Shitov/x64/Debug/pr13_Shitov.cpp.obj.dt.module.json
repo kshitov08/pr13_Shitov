@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "pr13_Shitov\\x64\\Debug\\pr13_Shitov.obj",
+            "outputs": [
+                "pr13_Shitov\\x64\\Debug\\pr13_Shitov.cpp.obj.dt.module.json",
+                "pr13_Shitov\\x64\\Debug\\pr13_Shitov.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

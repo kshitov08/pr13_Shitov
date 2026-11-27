@@ -1,0 +1,3 @@
+﻿  pr13_Shitov.cpp
+D:\pr13Shitov\pr13_Shitov\pr13_Shitov.cpp(200,13): warning C4101: id: неиспользованная локальная переменная
+  pr13_Shitov.vcxproj -> D:\pr13Shitov\pr13_Shitov\x64\Debug\pr13_Shitov.exe
